@@ -1,0 +1,12 @@
+#David Saavedra 9D
+#05/09/2025
+#Excercise 1
+
+age = 14
+name = "David"
+first_last_name = "Saavedra Molina"
+counter= 0
+counter += 1
+greeting = "Hello, ¿How are you? My name is"
+message = greeting + " " + name + " " + first_last_name + " and I am" + " " + str(age) + " " + "years old."
+print(message)
